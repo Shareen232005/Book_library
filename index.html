@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nexa Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">
+    <img src="assets/books/icons/book.svg" class="logo-icon" alt="Book">
+    <h1>Library</h1>
+  </div>
+
+  <nav>
+    <a href="#home" class="nav-link active">Home</a>
+    <a href="#books" class="nav-link">Books</a>
+    <a href="#categories" class="nav-link">Categories</a>
+    <a href="#history" class="nav-link">History</a>
+  </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h2>Find Your Next Great Read</h2>
+    <p>Explore thousands of books from our digital library</p>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search books..." onkeyup="searchBooks()">
+      <img src="assets/books/icons/search.svg" alt="Search Icon" class="icon">
+    </div>
+</section>
+
+
+<!-- CATEGORIES -->
+<section class="categories" id="categories">
+
+  <button onclick="filterCategory('All')">All</button>
+  <button onclick="filterCategory('Fiction')">Fiction</button>
+  <button onclick="filterCategory('Self Help')">Self Help</button>
+  <button onclick="filterCategory('Programming')">Programming</button>
+</section>
+
+<!-- BOOK LIST -->
+<section class="books" id="books">
+  <h2>Popular Books</h2>
+  <div class="book-grid" id="bookList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<section class="history" id="history">
+  <h2>Borrowing History</h2>
+  <ul id="historyList"></ul>
+</section>
